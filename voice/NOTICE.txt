@@ -1,0 +1,5 @@
+CoachMate coach voice. Files here and who made them:
+voice.onnx   Kokoro-82M v1.0 by hexgrad, Apache License 2.0. Changed: weights stored as 8-bit numbers.
+voices.f32   Kokoro-82M stock voices am_onyx, am_fenrir, af_heart, Apache License 2.0. Changed: three of them joined in one file.
+words.txt    misaki 0.9.4 dictionaries by hexgrad, Apache License 2.0. Changed: joined, our own words added.
+Kokoro's makers credit: Koniwa tnc (CC BY 3.0) and SIWIS (CC BY 4.0).

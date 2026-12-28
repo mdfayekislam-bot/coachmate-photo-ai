@@ -10,6 +10,8 @@ Three small model files that let the CoachMate app read photos on the phone, wit
 
 Data only, no program code. The answers are guesses and can be wrong. Not a medical device, and not for telling medicines apart.
 
+The `voice` folder holds the three files of the coach voice, which lets the app speak English on the phone without the internet, with their licence and notice.
+
 Licences and sources are in LICENSES.md. SHA-256 of each file:
 
 ```
